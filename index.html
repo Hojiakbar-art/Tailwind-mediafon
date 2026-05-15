@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-    <header class="flex items-center justify-between w-[100%] p-[10px_20px] border-b-1">
+    <header class="flex items-center justify-around w-[100%] lg:max-w-300 p-[10px_0px] border-b-1 m-auto">
         <h1 class="text-[30px] font-bold">beauty<span class="text-green-400">salom</span>.</h1>
         <nav class="hidden lg:flex lg:gap-5 lg:items-center">
             <a class="text-green-400" href="#">Início</a>
@@ -19,5 +19,19 @@
         </nav>
             <i class="fa-solid fa-bars-staggered lg:!hidden"></i>
     </header>
+
+    <section class="lg:flex lg:items-center lg:justify-around w-[100%] lg:max-w-300 p-[10px_0px] lg:m-auto mt-10 lg:mt-10">
+        <div class="hidden lg:flex flex-col gap-10">
+            <h1 class="text-[30px] font-bold  mt-4">Saúde natural para <br> os seus cabelos</h1>
+            <p class="mt-4 text-gray-500">Um salão exclusivo em São Paulo, <br> especializado em tratamentos naturais.</p>
+            <p class="text-white bg-green-400 p-5 rounded-[10px] text-center  w-70 mt-4">Agendar um horário</p>
+        </div>
+        <img src="./src/Img.png" alt="">
+        <div class="lg:hidden">
+            <h1 class="text-[30px] font-bold text-center mt-4">Saúde natural para <br> os seus cabelos</h1>
+            <p class="mt-4 text-center text-gray-500">Um salão exclusivo em São Paulo, <br> especializado em tratamentos naturais.</p>
+            <p class="text-white bg-green-400 p-5 rounded-[10px] text-center w-70 m-auto mt-4">Agendar um horário</p>
+        </div>
+    </section>
 </body>
 </html>
